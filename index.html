@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo app - starter template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <header class="todo-header">
+                <h1>my todo list</h1>
+                <p class="subtitle">stay organized and productive</p>
+            </header>
+
+            <div class="todo-input-container">
+                <input
+                    type="text"
+                    id="todoinput"
+                    class="todo-input"
+                    placeholder="add a new task..."
+                    autocomplete="off"
+                >
+                <button id="addtodobtn" class="add-btn"></button>
+                    
+            </div>
+
+            <div class="filter-container">
+                <buttton class="filter-btn active" data-filter="all">all</buttton>
+                <button class="filter-btn" data-filter="active">active</button>
+                <button class="filter-btn" data-filter="completed">completed</button>
+            </div>
+
+            <ul id="todolist"vclass="todo-list">
+                <!-- todo items will be dynamically added here-->
+                <!-- sample tools for demonstration-->
+                <li class="todo-item">
+                    <input type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">complete project documentation</span>
+                    <button class="delete-btn"></button>
+                </li>
+                <li class="todo-item completed">
+                    <input type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">update team on progress</span>
+                    <button class="delete-btn"></button>
+                </li>
+            </ul>
+
+            <div class="todo-footer">
+                <span id="itemsleft" class="items-left">2 items left</span>
+                <button id="clearcompleted8tn" class="clear-completed"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
